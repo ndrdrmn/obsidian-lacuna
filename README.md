@@ -25,6 +25,7 @@ Lacuna is an **early beta** (0.1.0), released for testing. Please read this firs
 - **No warranty.** It is MIT-licensed, free software, provided as is (see [License](#license)).
 - **Made with AI help.** The plugin was written with Claude Code. The code is small and readable, and the tests are in `tests/`; reviews are welcome.
 - **Check the download.** The release files are built by GitHub Actions from the tagged source. To check that `main.js` is the build of this repository: `gh attestation verify main.js -R ndrdrmn/obsidian-lacuna`.
+- **No icon in the ribbon?** The ribbon may be hidden (Settings → Appearance → Show ribbon). Open the sidebar from the command palette instead: **Lacuna: Open sidebar**.
 - **Found a bug?** Open an [issue](https://github.com/ndrdrmn/obsidian-lacuna/issues/new/choose) with your Obsidian version, your system, the steps, and the history note if there is one. Please do not paste private text.
 - **Impressions, questions, ideas?** They are welcome in [Discussions](https://github.com/ndrdrmn/obsidian-lacuna/discussions); Issues are for bugs.
 
@@ -69,7 +70,7 @@ When the marker sits alone on its line, a `glossa` or `cf` answer may be several
 
 ### Solve it
 
-Open the **Lacuna** sidebar (the highlighter icon in the ribbon). It lists the lacunae of the current note, or of the whole vault. For each one:
+Open the **Lacuna** sidebar: click the highlighter icon in the ribbon, or run the command **Lacuna: Open sidebar** (Ctrl/Cmd+P). The command works even if you have hidden the ribbon (Settings → Appearance → Show ribbon). The sidebar lists the lacunae of the current note, or of the whole vault. For each one:
 
 - **Solve** asks Claude. Searches run one at a time in the background; you can keep writing. A notice tells you when one ends.
 - **Answer myself** opens a dialog where you type the answer yourself, with an optional source (a link, or free text such as a book or "from memory"). It is applied at once.
