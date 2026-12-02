@@ -25,7 +25,8 @@ Lacuna is an **early beta** (0.1.0), released for testing. Please read this firs
 - **No warranty.** It is MIT-licensed, free software, provided as is (see [License](#license)).
 - **Made with AI help.** The plugin was written with Claude Code. The code is small and readable, and the tests are in `tests/`; reviews are welcome.
 - **Check the download.** The release files are built by GitHub Actions from the tagged source. To check that `main.js` is the build of this repository: `gh attestation verify main.js -R ndrdrmn/obsidian-lacuna`.
-- **Found a bug?** Open an [issue](https://github.com/ndrdrmn/obsidian-lacuna/issues) with your Obsidian version, your system, the steps, and the history note if there is one. Please do not paste private text.
+- **Found a bug?** Open an [issue](https://github.com/ndrdrmn/obsidian-lacuna/issues/new/choose) with your Obsidian version, your system, the steps, and the history note if there is one. Please do not paste private text.
+- **Impressions, questions, ideas?** They are welcome in [Discussions](https://github.com/ndrdrmn/obsidian-lacuna/discussions); Issues are for bugs.
 
 ## Requirements
 

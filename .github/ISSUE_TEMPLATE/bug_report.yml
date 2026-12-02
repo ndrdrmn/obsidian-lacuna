@@ -1,0 +1,87 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Lacuna. This form is for **bugs**. For impressions, questions and ideas, please use [Discussions](https://github.com/ndrdrmn/obsidian-lacuna/discussions).
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What did you see? Include any error message or notice, word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, step by step, starting from a note and a marker (`==?…==`).
+      placeholder: |
+        1. Type ==?fill: launch date== in a note
+        2. Open the Lacuna sidebar and press Solve
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: lacuna-version
+    attributes:
+      label: Lacuna version
+      description: Settings → Community plugins → Lacuna
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: obsidian-version
+    attributes:
+      label: Obsidian version
+      description: Settings → General (shown at the top)
+      placeholder: "1.8.9"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed Lacuna
+      options:
+        - BRAT
+        - By hand (main.js, manifest.json, styles.css)
+        - From source
+    validations:
+      required: true
+  - type: input
+    id: claude-version
+    attributes:
+      label: Claude Code version
+      description: "The output of `claude --version`. Leave empty if the bug has nothing to do with Solve (for example Answer myself)."
+      placeholder: "2.1.0 (Claude Code)"
+  - type: textarea
+    id: history-note
+    attributes:
+      label: The history note
+      description: If a history note was created, paste its text (it is in the `Apparatus/` folder). It records the question, the context sent and what came back.
+      render: markdown
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed any private text from what I pasted here.
+          required: true
