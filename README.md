@@ -2,6 +2,8 @@
 
 An Obsidian plugin for writers. When you don't know a fact while writing, drop a marker, keep going, and resolve it later with sourced answers from Claude. Or answer it yourself.
 
+![Demo: a marker is typed with ==?, solved from the sidebar, reviewed, accepted, and the answer arrives with a footnote linking to its history note](docs/demo/Voyager_Golden_Record_Captioned_Short.gif)
+
 ```
 Windows 95 was released on ==?suppl: exact retail release date==.
 ```
